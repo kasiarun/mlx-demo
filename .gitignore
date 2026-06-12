@@ -1,0 +1,3 @@
+*.safetensors
+Llama-3.2-3B-*/
+adapters/*.safetensors
